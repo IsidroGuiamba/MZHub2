@@ -1,0 +1,7 @@
+{
+  "name": "MZHub - Marketplace & Rede Social Moçambique",
+  "description": "A maior plataforma de descoberta de negócios locais e serviços em Moçambique, combinando feed social, avaliações reais e pagamentos via M-Pesa.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
